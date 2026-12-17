@@ -265,6 +265,9 @@ link them here. For example:
 ![Taskflow dashboard](docs/screenshots/dashboard.png)
 ```
 
+
+![Dashboard] (./assests/Dashboard.png)
+
 Suggested screenshots:
 
 -   Dashboard
