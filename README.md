@@ -258,23 +258,20 @@ with the actual PostgreSQL schema.
 
 ## Screenshots
 
-Add screenshots of the running application to `docs/screenshots/`, then
-link them here. For example:
-
-``` markdown
-![Taskflow dashboard](docs/screenshots/dashboard.png)
-```
-
 #Dashboard
 ![Dashboard](Taskflow-Frontend/src/assets/Dashboard.png)
 
-Suggested screenshots:
+#Projects
+![Projects](Taskflow-Frontend/src/assets/Projects.png)
 
--   Dashboard
--   Projects
--   Task board
--   Bug management
--   Timesheet
+#User Management
+![UserManagement](Taskflow-Frontend/src/assets/UserManagement.png)
+
+#Bugs
+![Bugs](Taskflow-Frontend/src/assets/Bugs.png)
+
+#Time Sheet
+![TimeSheet](Taskflow-Frontend/src/assets/TimeSheet.png)
 
 ## Deployment
 
