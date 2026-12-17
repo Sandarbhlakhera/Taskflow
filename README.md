@@ -5,9 +5,6 @@ teams organize work in shared workspaces. It brings projects, tasks,
 team collaboration, bug reporting, activity tracking, and time tracking
 together in one place.
 
-> **Project status:** Update this section as features are completed and
-> the application evolves.
-
 ## Features
 
 The application includes the following functionality:
@@ -22,9 +19,6 @@ The application includes the following functionality:
 -   Time tracking with start, pause, resume, and stop controls
 -   Timesheet views
 -   User profile management
-
-Only list features here that are implemented and working in the version
-you publish.
 
 ## Technology Stack
 
@@ -79,8 +73,6 @@ Taskflow/
 └── README.md
 ```
 
-The exact folders may change as the project develops.
-
 ## Getting Started
 
 Follow these steps to run the project locally.
@@ -113,10 +105,6 @@ repository.
     connection details.
 4.  Apply the project's database schema or migrations, following the SQL
     files and setup instructions in the backend repository.
-
-> The database schema and migration steps should be documented here once
-> the project's current SQL setup is confirmed.
-
 
 ### 3. Configure the backend
 
@@ -203,10 +191,7 @@ outside the source code.
     required `VITE_` variables.
 -   Never commit `.env` files, database passwords, JWT secrets, SMTP
     credentials, or other private values to GitHub.
-
-Do not put real credentials in this README. Document variable names and
-safe example values only.
-
+    
 ## Running the Application
 
 For local development, run the backend and frontend in separate
@@ -215,22 +200,15 @@ terminals:
   -----------------------------------------------------------------------
   Application             Directory               Command
   ----------------------- ----------------------- -----------------------
-  Backend                 `Taskflow-Backend`      `npm run dev` (if
-                                                  defined in
-                                                  `package.json`)
+  Backend                 `Taskflow-Backend`      `npm run dev` 
 
-  Frontend                `Taskflow-Frontend`     `npm run dev` (if
-                                                  defined in
-                                                  `package.json`)
+  Frontend                `Taskflow-Frontend`     `npm run dev` 
   -----------------------------------------------------------------------
 
 The frontend must be configured to send API requests to the backend's
 local address.
 
 ## API Documentation
-
-Backend API routes are implemented in the backend source code. A
-separate API reference can be added at:
 
 -   `docs/API.md`
 
@@ -243,18 +221,9 @@ For each endpoint, document:
 -   Successful response
 -   Possible error responses
 
-Do not document an endpoint until you have checked its actual route and
-controller implementation.
-
 ## Database Documentation
 
-Database details can be documented in:
-
 -   `docs/DATABASE.md`
-
-Include the tables, important columns, relationships, constraints, and
-any setup or migration instructions. Keep this documentation in sync
-with the actual PostgreSQL schema.
 
 ## Screenshots
 
@@ -285,10 +254,6 @@ The frontend and backend are deployed separately:
 -   **Database:** Use a reachable PostgreSQL database and configure the
     backend connection string.
 
-Update this section with the actual deployed URLs and provider-specific
-instructions after deployment is complete. Never commit production
-secrets.
-
 ## Contributing and Development
 
 When making changes:
@@ -300,8 +265,6 @@ When making changes:
 4.  Commit meaningful changes with a clear message.
 5.  Push the branch to GitHub.
 
-Keep this README and the files in `docs/` updated when project setup,
-features, APIs, or database structure changes.
 
 ## License
 
