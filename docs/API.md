@@ -357,5 +357,3 @@ Socket.IO runs on the same server as the API (`http://localhost:5000`). It keeps
 | Client to server | `join-project` | project id (number) | Joins the room for that project's board |
 | Client to server | `task-updated` | `{ projectId }` | Tells other viewers that a task changed |
 | Server to clients | `task-updated` | the same payload | The board reloads its tasks |
-
-Socket connections are not authenticated yet. The events carry no private data, and every change is still checked through the REST API.
