@@ -28,31 +28,37 @@ you publish.
 
 ## Technology Stack
 
-### Frontend
 
--   React
--   Vite
--   Tailwind CSS
--   React Router
--   Recharts
--   Socket.IO Client
+## Technology Stack
+
+### Frontend
+- React 19
+- Vite 8
+- React Router 7
+- Tailwind CSS 4
+- Axios
+- Recharts
+- dnd-kit
+- Socket.IO Client
 
 ### Backend
-
--   Node.js
--   Express
--   PostgreSQL
--   `pg` (PostgreSQL client)
--   JSON Web Tokens (JWT)
--   `bcryptjs`
--   Multer
--   Socket.IO
+- Node.js
+- Express 5
+- PostgreSQL
+- pg (PostgreSQL client)
+- JSON Web Tokens (JWT)
+- bcrypt / bcryptjs
+- Multer (file uploads)
+- Nodemailer (email functionality)
+- Socket.IO
+- Zod
+- Express Validator
 
 ### Development Tools
-
--   Git and GitHub
--   Postman
--   Visual Studio Code
+- Git and GitHub
+- Postman
+- Visual Studio Code
+- Nodemon
 
 ## Repository Structure
 
@@ -114,61 +120,80 @@ repository.
 > The database schema and migration steps should be documented here once
 > the project's current SQL setup is confirmed.
 
+
 ### 3. Configure the backend
 
-Open a terminal in the backend directory:
+Navigate to the backend directory:
 
-``` bash
+```bash
 cd Taskflow-Backend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-Create a `.env` file in `Taskflow-Backend` using `.env.example` as a
-guide:
+Create your environment file:
 
-``` bash
-# Windows PowerShell
+```powershell
 Copy-Item .env.example .env
 ```
 
-Update the values in `.env` for your local environment. At minimum,
-check the database connection, JWT secret, frontend/client URL, and any
-optional email settings.
+Configure your database connection, JWT secret,
+frontend URL, and other required environment variables.
 
-Start the backend using the development or start script defined in
-`Taskflow-Backend/package.json`:
+Start the development server:
 
-``` bash
+```bash
 npm run dev
 ```
 
-If the package does not define a `dev` script, use the appropriate
-script listed under `scripts` in `package.json`.
+To start the server without Nodemon:
+
+```bash
+npm start
+```
+
 
 ### 4. Configure the frontend
 
-Open a second terminal in the frontend directory:
+Navigate to the frontend directory:
 
-``` bash
+```bash
 cd Taskflow-Frontend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-Create the frontend environment file if the application requires one.
-Use the variable names expected by the frontend source code and its
-deployment configuration. Do not assume that a variable name from
-another project will work here.
+Start the development server:
 
-Start the frontend using the script defined in
-`Taskflow-Frontend/package.json`:
-
-``` bash
+```bash
 npm run dev
 ```
 
-Vite commonly serves the local frontend at `http://localhost:5173`,
-unless the project configuration specifies another port.
+Create a production build:
 
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+Check code quality:
+
+```bash
+npm run lint
+```
 ## Environment Variables
 
 Environment variables keep machine-specific configuration and secrets
