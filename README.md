@@ -266,7 +266,7 @@ link them here. For example:
 ```
 
 #Dashboard
-![Dashboard] (Taskflow-Frontend/src/assets/Dashboard.png)
+![Dashboard](Taskflow-Frontend/src/assets/Dashboard.png)
 
 Suggested screenshots:
 
