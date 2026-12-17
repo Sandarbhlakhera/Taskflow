@@ -210,7 +210,7 @@ local address.
 
 ## API Documentation
 
--   `docs/API.md`
+-   [API Documentation](docs/API.md)
 
 For each endpoint, document:
 
@@ -223,7 +223,7 @@ For each endpoint, document:
 
 ## Database Documentation
 
--   `docs/DATABASE.md`
+-   [DATABASE Documentation](docs/DATABASE.md)
 
 # Screenshots
 
