@@ -225,21 +225,21 @@ For each endpoint, document:
 
 -   `docs/DATABASE.md`
 
-## Screenshots
+# Screenshots
 
-#Dashboard
+# Dashboard
 ![Dashboard](Taskflow-Frontend/src/assets/Dashboard.png)
 
-#Projects
+# Projects
 ![Projects](Taskflow-Frontend/src/assets/Projects.png)
 
-#User Management
+# User Management
 ![UserManagement](Taskflow-Frontend/src/assets/UserManagement.png)
 
-#Bugs
+# Bugs
 ![Bugs](Taskflow-Frontend/src/assets/Bugs.png)
 
-#Time Sheet
+# Time Sheet
 ![TimeSheet](Taskflow-Frontend/src/assets/TimeSheet.png)
 
 ## Deployment
