@@ -28,9 +28,6 @@ you publish.
 
 ## Technology Stack
 
-
-## Technology Stack
-
 ### Frontend
 - React 19
 - Vite 8
