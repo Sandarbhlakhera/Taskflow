@@ -58,19 +58,125 @@ maintained in separate directories within the same repository.
 
 ``` text
 Taskflow/
-├── Taskflow-Frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-├── Taskflow-Backend/
-│   ├── src/
-│   ├── uploads/
-│   ├── package.json
-│   ├── .env.example
-│   └── ...
+├── README.md
+│
 ├── docs/
-└── README.md
+│   ├── API.md                      
+│   ├── DATABASE.md              
+│
+├── Taskflow-Backend/
+│   ├── .env.example                
+│   ├── package.json  
+│   ├── uploads/                     
+│   └── src/
+│       ├── app.js                   
+│       ├── server.js                
+│       ├── config/
+│       │   └── db.js                
+│       ├── middleware/
+│       │   ├── authMiddleware.js    
+│       │   ├── roleMiddleware.js    
+│       │   └── errorHandler.js      
+│       ├── routes/
+│       │   ├── authRoutes.js
+│       │   ├── userRoutes.js
+│       │   ├── workspaceRoutes.js
+│       │   ├── projectRoutes.js
+│       │   ├── taskRoutes.js
+│       │   ├── commentRoutes.js
+│       │   ├── notificationRoutes.js
+│       │   ├── dashboardRoutes.js
+│       │   ├── activityRoutes.js
+│       │   ├── timerRoutes.js
+│       │   └── bugRoutes.js
+│       ├── controllers/             
+│       │   ├── authController.js
+│       │   ├── userController.js
+│       │   ├── workspaceController.js
+│       │   ├── projectController.js
+│       │   ├── taskController.js
+│       │   ├── commentController.js
+│       │   ├── notificationController.js
+│       │   ├── dashboardController.js
+│       │   ├── activityController.js
+│       │   ├── timerController.js
+│       │   └── bugController.js
+│       ├── services/                
+│       │   ├── authService.js
+│       │   ├── passwordResetService.js
+│       │   ├── workspaceService.js
+│       │   ├── projectService.js
+│       │   ├── taskService.js
+│       │   ├── commentService.js
+│       │   ├── notificationService.js
+│       │   ├── timerService.js
+│       │   └── bugService.js
+│       ├── models/                  
+│       │   ├── User.js
+│       │   ├── Workspace.js
+│       │   ├── WorkspaceMember.js
+│       │   ├── Project.js
+│       │   ├── ProjectMember.js
+│       │   ├── Task.js
+│       │   ├── Comment.js
+│       │   ├── TaskActivity.js
+│       │   ├── Notification.js
+│       │   ├── TimeEntry.js
+│       │   ├── Bug.js
+│       │   ├── PasswordReset.js
+│       │   └── Dashboard.js      
+│       └── utils/
+│           ├── ApiError.js
+│           ├── ApiResponse.js
+│           ├── activityLogger.js
+│           ├── mailer.js
+│           ├── mentions.js
+│           ├── buildUpdate.js
+│           └── withTransaction.js
+│
+└── Taskflow-Frontend/
+    ├── .env.example                 
+    ├── package.json
+    ├── vite.config.js
+    ├── eslint.config.js                  
+    ├── index.html
+    ├── public/
+    └── src/
+        ├── main.jsx                 
+        ├── App.jsx                  
+        ├── index.css                
+        ├── constants.js             
+        ├── api/
+        │   ├── client.js            
+        │   └── api.js               
+        ├── context/
+        │   ├── AuthContext.jsx      
+        │   └── TimerContext.jsx     
+        ├── utils/
+        │   └── duration.js          
+        ├── components/
+        │   ├── Layout.jsx           
+        │   ├── ui.jsx               
+        │   ├── TaskModal.jsx        
+        │   ├── ProjectSettings.jsx
+        │   ├── TimerPanel.jsx
+        │   └── ReportBug.jsx
+        ├── pages/
+        │   ├── Login.jsx
+        │   ├── Register.jsx
+        │   ├── ForgotPassword.jsx
+        │   ├── ResetPassword.jsx
+        │   ├── Dashboard.jsx
+        │   ├── Projects.jsx
+        │   ├── ArchivedProjects.jsx
+        │   ├── Board.jsx            
+        │   ├── Members.jsx
+        │   ├── Activity.jsx
+        │   ├── Bugs.jsx
+        │   ├── Timesheet.jsx
+        │   ├── Profile.jsx
+        │   └── Notifications.jsx
+        └── assets/                  
 ```
 
 ## Getting Started
